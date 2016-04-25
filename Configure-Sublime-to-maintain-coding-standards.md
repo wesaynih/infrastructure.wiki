@@ -1,3 +1,5 @@
+To maintain coding standards following the project guidelines it is helpful to configure Sublime Text and make it detect coding violations!
+
 1. Open Sublime and press `Cmd+Shift+P` (OS X)
 2. Type _install_ and choose `Package Control: Install Package`
 3. Find and select `EditorConfig`
