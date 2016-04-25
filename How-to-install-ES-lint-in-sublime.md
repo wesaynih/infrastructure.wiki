@@ -1,8 +1,8 @@
-1. Open Sublime and press `CMD+Shift+P` (mac)
+1. Open Sublime and press `Cmd+Shift+P` (OS X)
 2. Type _install_ and choose `Package Control: Install Package`
 3. Find and select `EditorConfig`
 4. Find and select `SublimeLinter`
 5. Find and select `SublimeLinter-contrib-eslint`
 6. Install `eslint` on your computer with `sudo npm install -g eslint` in Terminal
-7. Make sure you have a file names .eslintrc in the root of your project
+7. Make sure you have a file names `.eslintrc` in the root of your project
 8. Restart Sublime and test if a violation of the code guidelines is detected (an extra space for example)
