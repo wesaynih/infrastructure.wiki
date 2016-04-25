@@ -1,4 +1,4 @@
-To maintain coding standards, it is good practice to use project guidelines. For following these rules it is helpful to configure Sublime Text and make it detect coding violations, like using to much/to little whitespace for example!
+To maintain coding standards, it is good practice to use project guidelines. For following these rules it is helpful to configure Sublime Text and make it detect coding violations, like using too much/too little whitespace for example!
 
 1. Open Sublime and press `Cmd+Shift+P` (OS X)
 2. Type _install_ and choose `Package Control: Install Package`
