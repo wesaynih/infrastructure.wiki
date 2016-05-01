@@ -4,7 +4,15 @@ Frameless is a project of [@robbert](http://github.com/robbert) and [@yolijn](ht
 
 [![wercker status](https://app.wercker.com/status/1fa0a05654b0206951b63fdc0409e624/s "wercker status")](https://app.wercker.com/project/bykey/1fa0a05654b0206951b63fdc0409e624)
 
+## License
+
+Frameless is not open source. It's copyrighted and all rights are reserved, like a book.
+
+Currently we're publicly putting the pieces back together, moving from a six years old 5000 commit Mercurial repository to a fresh Git repository. This time around we aim to have very strict continuous integration and unit test standards.
+
 ## Contributing
+
+Don't fork, it's copyrighted.
 
 1. Swear the oath.
 2. Clone the repository.
