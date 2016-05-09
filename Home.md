@@ -2,7 +2,7 @@
 
 Frameless is a project of [@robbert](http://github.com/robbert) and [@yolijn](http://github.com/yolijn) who spend their time largely in their sunny research lab, designing and developing a template framework for the web platform that they would enjoy using.
 
-[![wercker status](https://app.wercker.com/status/1fa0a05654b0206951b63fdc0409e624/s "wercker status")](https://app.wercker.com/project/bykey/1fa0a05654b0206951b63fdc0409e624)
+[![wercker status](https://app.wercker.com/status/1fa0a05654b0206951b63fdc0409e624/s "wercker status")](https://app.wercker.com/project/bykey/1fa0a05654b0206951b63fdc0409e624) [![Dependency Status](https://gemnasium.com/wesaynih/frameless.svg)](https://gemnasium.com/wesaynih/frameless.svg)
 
 ## License
 
