@@ -19,3 +19,5 @@ Don't fork, it's copyrighted.
 3. Run `npm install` to install the pre-commit hook and package dependencies.
 4. Configure your editor to maintain coding standards: [Configuring Sublime](https://github.com/wesaynih/frameless/wiki/Configure-Sublime-to-maintain-coding-standards).
 5. Talk to us.
+
+When you start working on an piece of work, assign the issue to yourself in [the issue tracker](https://github.com/wesaynih/frameless/issues). When you commit, make sure to reference the commit number. For example: `git commit -m "Unicode support for filename validation. Resolves #123"`. When you accidentally forgot to reference the issue in your commit, reference the commit from the issue instead.
