@@ -10,7 +10,7 @@ Frameless is not open source. It's copyrighted and all rights are reserved, like
 
 Currently we're publicly putting the pieces back together, moving from a six years old 5000 commit Mercurial repository to a fresh Git repository. This time around we aim to have very strict continuous integration and unit test standards.
 
-## Contributing
+## Collaborating
 
 Don't fork, it's copyrighted.
 
