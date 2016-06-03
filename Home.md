@@ -17,7 +17,7 @@ Don't fork, it's copyrighted.
 1. Swear the oath.
 2. Clone the repository.
 3. Run `npm install` to install the pre-commit hook and package dependencies.
-4. Configure your editor to maintain coding standards: [Configuring Sublime](https://github.com/wesaynih/frameless/wiki/Configure-Sublime-to-maintain-coding-standards).
+4. Configure your editor to maintain coding standards: [Configuring Sublime](https://github.com/wesaynih/infrastructure/wiki/Coding-standards#configure-sublime-to-maintain-coding-standards).
 5. Talk to us.
 
 When you start working on an piece of work, assign the issue to yourself in [the issue tracker](https://github.com/wesaynih/frameless/issues). When you commit, make sure to reference the commit number. For example:
