@@ -1,1 +1,0 @@
-* [JSDoc documentation](https://developers.google.com/closure/compiler/docs/js-for-compiler#tags)
