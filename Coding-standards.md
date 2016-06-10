@@ -19,3 +19,15 @@ To maintain coding standards, it is good practice to use project guidelines. For
 1. Install `eslint` on your computer with `sudo npm install -g eslint` in Terminal
 1. Make sure you have a file names `.eslintrc` in the root of your project
 1. Restart Sublime and test if a violation of the code guidelines is detected (an extra space for example)
+
+## Branch names for issue branches
+
+Using the issue number in your branch name will automatically add the commit to the issue info.
+We'll use `your_name/issue-issue_number` so for example `yolijn/issue-42`
+
+For renaming a branch locally and remotely:
+```
+git branch -m old_branch new_branch         # Rename branch locally    
+git push origin :old_branch                 # Delete the old branch    
+git push --set-upstream origin new_branch   # Push the new branch, set local branch to track the new remote
+```
