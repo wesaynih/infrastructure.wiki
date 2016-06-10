@@ -28,6 +28,6 @@ We'll use `your_name/issue-issue_number` so for example `yolijn/issue-42`
 For renaming a branch locally and remotely:
 ```
 git branch -m old_branch new_branch         # Rename branch locally    
-git push origin :old_branch                 # Delete the old branch    
 git push --set-upstream origin new_branch   # Push the new branch, set local branch to track the new remote
+git push origin :old_branch                 # Delete the old branch    
 ```
