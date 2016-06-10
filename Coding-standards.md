@@ -31,3 +31,61 @@ git branch -m old_branch new_branch         # Rename branch locally
 git push --set-upstream origin new_branch   # Push the new branch, set local branch to track the new remote
 git push origin :old_branch                 # Delete the old branch    
 ```
+
+## Ordering code in modules
+
+When defining a module:
+
+1. First define a constructor or namespace object.
+2. Define static properties
+3. Define static methods
+4. Define prototype properties
+5. Define prototype methods that override the parent class
+6. Define prototype methods
+
+For example:
+
+```js
+/**
+ * @constructor
+ */
+function Vector()
+{
+    // Step 1
+}
+
+/**
+ * @private
+ * @const {number}
+ */
+Vector.__min = -Infinity; // Step 2
+
+/**
+ * @param {Array} array
+ */
+Vector.from = function (array)
+{
+    // Step 3
+};
+
+/** @type {number} */
+Vector.prototype.length = 0; // Step 4
+
+/**
+ * @override
+ * @return {string}
+ */
+Vector.prototype.toString = function()
+{
+    // Step 5
+};
+
+/**
+ * @override
+ * @return {string}
+ */
+Vector.prototype.clone = function()
+{
+    // Step 6
+};
+```
